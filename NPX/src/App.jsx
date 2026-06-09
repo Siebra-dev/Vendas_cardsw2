@@ -1,16 +1,14 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import { Routes, Route } from 'react-router-dom';
+import Home from '../pages/Home';
+import About from '../pages/About';
 
-function App() {
 
-  return (
-    <>
-      
-    </>
-  )
+export default function AppRoutes() {
+    return (
+        <Routes>
+            <Route path='/' element={<Home/>}/>
+            <Route path='/About' element={<About/>}/>
+            <Route path= '*' element={<h2>Página não encontrada</h2>}/>
+        </Routes>
+    )
 }
-
-export default App
