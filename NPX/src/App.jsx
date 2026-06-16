@@ -1,14 +1,17 @@
-import { Routes, Route } from 'react-router-dom';
-import Home from '../pages/Home';
-import About from '../pages/About';
+import AppRoutes from './Routes/AppRoutes'
+import Header from './components/Header'
+import './App.css'
 
+function App() {
 
-export default function AppRoutes() {
     return (
-        <Routes>
-            <Route path='/' element={<Home/>}/>
-            <Route path='/About' element={<About/>}/>
-            <Route path= '*' element={<h2>Página não encontrada</h2>}/>
-        </Routes>
+        <>
+            <Header />
+            <main>
+                <AppRoutes />
+            </main>
+        </>
     )
 }
+
+export default App
